@@ -1,7 +1,11 @@
 {
   "redirects": [
-    { "source": "http://aprendalearn.com.br/(.*)", "destination": "https://aprendalearn.com.br/$1", "permanent": true },
-    { "source": "https://www.aprendalearn.com.br/(.*)", "destination": "https://aprendalearn.com.br/$1", "permanent": true }
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.aprendalearn.com.br" }],
+      "destination": "https://aprendalearn.com.br/$1",
+      "permanent": true
+    }
   ],
   "headers": [
     {
